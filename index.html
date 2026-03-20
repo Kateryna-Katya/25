@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        <?= $domainTitle ?> — Технологии, которые работают на вас
+    </title>
+<link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' style='stop-color:%237c3aed' /%3E%3Cstop offset='100%25' style='stop-color:%2306b6d4' /%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M20 50 L40 70 L80 30' fill='none' stroke='url(%23g)' stroke-width='12' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='20' cy='50' r='8' fill='%237c3aed'/%3E%3Ccircle cx='80' cy='30' r='8' fill='%2306b6d4'/%3E%3C/svg%3E">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=JetBrains+Mono&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="./#hero" class="logo">
+                    <span class="logo__dot"></span>
+                    <?= $domainTitle ?>
+                </a>
+
+                <ul class="nav__list">
+                    <li><a href="./#hero" class="nav__link">Главная</a></li>
+                    <li><a href="./#courses" class="nav__link">Направления</a></li>
+                    <li><a href="./#method" class="nav__link">Методология</a></li>
+                    <li><a href="./#career" class="nav__link">Карьера</a></li>
+                    <li><a href="./#faq" class="nav__link">FAQ</a></li>
+                </ul>
+
+                <a href="./#contact" class="btn btn--outline">Связаться</a>
+
+                <button class="burger" aria-label="Menu">
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main data-scroll-container>
+        <section class="hero" id="hero">
+            <div class="hero__bg">
+                <div class="hero__circle hero__circle--1"></div>
+                <div class="hero__circle hero__circle--2"></div>
+            </div>
+        
+            <div class="container hero__container">
+                <div class="hero__content">
+                    <div class="hero__badge" data-aos="fade-down">
+                        <i class="fas fa-rocket"></i> Платформа года в Германии
+                    </div>
+                    <h1 class="hero__title">
+                        Постройте карьеру, которая <span class="text-gradient">работает на вас</span>
+                    </h1>
+                    <p class="hero__subtitle">
+                        Инновационная технология обучения IT-специалистов. Переосмыслите подход к развитию и откройте новые
+                        горизонты проекта с AI-инструментами.
+                    </p>
+                    <div class="hero__actions">
+                        <a href="#contact" class="btn btn--primary">Начать сейчас</a>
+                        <a href="#courses" class="btn btn--link">Узнать детали <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+        
+                <div class="hero__viz">
+                    <div class="hero__card">
+                        <div class="hero__card-icon"><i class="fas fa-code"></i></div>
+                        <div class="hero__card-info">
+                            <span class="hero__card-label">Доступ к платформе</span>
+                            <span class="hero__card-value">Открыт</span>
+                        </div>
+                    </div>
+                    <div class="hero__code-window">
+                        <div class="code-header">
+                            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                        </div>
+                        <code>
+                            <span class="token-1">const</span> school = <span class="token-2">"<?= $domainTitle ?>"</span>;<br>
+                            <span class="token-1">if</span> (user.ready) { <br>
+                            &nbsp;&nbsp;school.<span class="token-3">startEvolution</span>(); <br>
+                            }
+                        </code>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="courses" id="courses">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag" data-aos="fade-right">Программы обучения</span>
+                    <h2 class="section-title">Технологии будущего, <br><span class="text-gradient">доступные сегодня</span></h2>
+                </div>
+        
+                <div class="courses__grid">
+                    <div class="course-card" data-aos="fade-up">
+                        <div class="course-card__inner">
+                            <div class="course-card__icon"><i class="fas fa-brain"></i></div>
+                            <h3 class="course-card__title">AI & Machine Learning</h3>
+                            <p class="course-card__text">AI-инструменты для реальных задач. Пошаговый путь, понятный каждому, от
+                                основ до нейросетей.</p>
+                            <ul class="course-card__list">
+                                <li><i class="fas fa-check"></i> Python & PyTorch</li>
+                                <li><i class="fas fa-check"></i> Промпт-инжиниринг</li>
+                            </ul>
+                            <a href="#contact" class="course-card__link">Узнать детали</a>
+                        </div>
+                    </div>
+        
+                    <div class="course-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="course-card__inner">
+                            <div class="course-card__icon"><i class="fas fa-layer-group"></i></div>
+                            <h3 class="course-card__title">Fullstack Developer</h3>
+                            <p class="course-card__text">Передовая цифровая инфраструктура. Постройте карьеру, создавая
+                                масштабируемые Web-приложения.</p>
+                            <ul class="course-card__list">
+                                <li><i class="fas fa-check"></i> React & Node.js</li>
+                                <li><i class="fas fa-check"></i> Cloud Architecture</li>
+                            </ul>
+                            <a href="#contact" class="course-card__link">Узнать детали</a>
+                        </div>
+                    </div>
+        
+                    <div class="course-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="course-card__inner">
+                            <div class="course-card__icon"><i class="fas fa-shield-halved"></i></div>
+                            <h3 class="course-card__title">Cybersecurity</h3>
+                            <p class="course-card__text">Методологии, доказавшие эффективность. Защита данных в эпоху глобальной
+                                цифровизации.</p>
+                            <ul class="course-card__list">
+                                <li><i class="fas fa-check"></i> Network Security</li>
+                                <li><i class="fas fa-check"></i> Ethical Hacking</li>
+                            </ul>
+                            <a href="#contact" class="course-card__link">Узнать детали</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="method" id="method">
+            <div class="container">
+                <div class="method__grid">
+                    <div class="method__info">
+                        <span class="section-tag">Как это работает</span>
+                        <h2 class="section-title">Ваш путь к <br><span class="text-gradient">новым возможностям</span></h2>
+                        <p class="method__desc">
+                            Мы разработали пошаговый путь, понятный каждому. Легко разобраться без опыта благодаря экспертной
+                            поддержке на всех этапах.
+                        </p>
+                        <div class="method__stats">
+                            <div class="stat-item">
+                                <span class="stat-num">94%</span>
+                                <span class="stat-text">Трудоустройство</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-num">24/7</span>
+                                <span class="stat-text">Поддержка</span>
+                            </div>
+                        </div>
+                    </div>
+        
+                    <div class="method__steps">
+                        <div class="step-card" data-step="01">
+                            <div class="step-card__content">
+                                <h4>Быстрый и лёгкий старт</h4>
+                                <p>Подключение занимает 2 минуты. Вы получаете доступ к платформе и вводным материалам сразу
+                                    после регистрации.</p>
+                            </div>
+                        </div>
+                        <div class="step-card" data-step="02">
+                            <div class="step-card__content">
+                                <h4>Практики сегодня</h4>
+                                <p>Никакой воды. Только технологии нового поколения и практики, применимые в реальных проектах
+                                    уже сегодня.</p>
+                            </div>
+                        </div>
+                        <div class="step-card" data-step="03">
+                            <div class="step-card__content">
+                                <h4>AI-поддержка</h4>
+                                <p>Ваш личный AI-ментор помогает оптимизировать код и переосмыслить подход к сложным задачам в
+                                    реальном времени.</p>
+                            </div>
+                        </div>
+                        <div class="step-card" data-step="04">
+                            <div class="step-card__content">
+                                <h4>Карьерный лифт</h4>
+                                <p>Постройте карьеру, которая работает на вас. Мы помогаем с офферами в топовые IT-компании
+                                    Европы.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="career" id="career">
+            <div class="container">
+                <div class="career__grid">
+                    <div class="career__content">
+                        <span class="section-tag" data-aos="fade-up">Ваше будущее</span>
+                        <h2 class="section-title">Постройте карьеру, <br><span class="text-gradient">которая работает на
+                                вас</span></h2>
+                        <p class="career__text">
+                            Наши выпускники работают в ведущих технологических компаниях Европы. Мы не просто учим коду — мы
+                            создаем стратегию роста на базе инноваций.
+                        </p>
+        
+                        <div class="career__benefits">
+                            <div class="benefit-item">
+                                <div class="benefit-icon"><i class="fas fa-euro-sign"></i></div>
+                                <div>
+                                    <h5>€55,000+</h5>
+                                    <p>Средняя зарплата Junior</p>
+                                </div>
+                            </div>
+                            <div class="benefit-item">
+                                <div class="benefit-icon"><i class="fas fa-briefcase"></i></div>
+                                <div>
+                                    <h5>350+ партнеров</h5>
+                                    <p>Вакансии по всей Германии</p>
+                                </div>
+                            </div>
+                        </div>
+        
+                        <a href="#contact" class="btn btn--primary">Получить план развития</a>
+                    </div>
+        
+                    <div class="career__visual">
+                        <div class="career__card career__card--main">
+                            <div class="career__card-header">
+                                <img src="/img/one.jpg" alt="Student" class="student-img">
+                                <div>
+                                    <strong>Маркус Вебер</strong>
+                                    <span>Software Engineer в SAP</span>
+                                </div>
+                            </div>
+                            <p>«Методологии
+                                <?= $domainTitle ?> позволили мне выйти на рынок Германии всего за 6 месяцев. Это был самый
+                                быстрый путь в индустрию!»
+                            </p>
+                        </div>
+                        <div class="career__card career__card--mini">
+                            <i class="fas fa-chart-line"></i>
+                            <span>+120% к доходу</span>
+                        </div>
+                    </div>
+                </div>
+        
+                <div class="partners">
+                    <p class="partners__title">Наши выпускники работают в:</p>
+                    <div class="marquee">
+                        <div class="marquee__content">
+                            <div class="partner-logo">SIEMENS</div>
+                            <div class="partner-logo">SAP</div>
+                            <div class="partner-logo">ADIDAS</div>
+                            <div class="partner-logo">BMW GROUP</div>
+                            <div class="partner-logo">DEUTSCHE BANK</div>
+                            <div class="partner-logo">ZALANDO</div>
+                            <div class="partner-logo">SIEMENS</div>
+                            <div class="partner-logo">SAP</div>
+                            <div class="partner-logo">ADIDAS</div>
+                            <div class="partner-logo">BMW GROUP</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="faq" id="faq">
+            <div class="container">
+                <div class="faq__wrapper">
+                    <div class="section-header text-center">
+                        <span class="section-tag">F.A.Q</span>
+                        <h2 class="section-title">Остались вопросы? <br><span class="text-gradient">У нас есть ответы</span>
+                        </h2>
+                    </div>
+        
+                    <div class="faq__list">
+                        <div class="faq__item">
+                            <div class="faq__question">
+                                <span>Нужен ли опыт в программировании для старта?</span>
+                                <div class="faq__icon"><i class="fas fa-plus"></i></div>
+                            </div>
+                            <div class="faq__answer">
+                                <p>Нет, наша программа разработана так, что в ней легко разобраться без опыта. Мы предлагаем
+                                    пошаговый путь, понятный каждому, начиная с самых основ цифровой инфраструктуры.</p>
+                            </div>
+                        </div>
+        
+                        <div class="faq__item">
+                            <div class="faq__question">
+                                <span>Как долго длится обучение?</span>
+                                <div class="faq__icon"><i class="fas fa-plus"></i></div>
+                            </div>
+                            <div class="faq__answer">
+                                <p>Интенсивный курс рассчитан на 6 месяцев. Однако доступ к платформе открыт навсегда, так что
+                                    вы можете переосмыслить подход к развитию и обучаться в своем темпе.</p>
+                            </div>
+                        </div>
+        
+                        <div class="faq__item">
+                            <div class="faq__question">
+                                <span>Актуальны ли знания для рынка Европы?</span>
+                                <div class="faq__icon"><i class="fas fa-plus"></i></div>
+                            </div>
+                            <div class="faq__answer">
+                                <p>Абсолютно. Платформа уже доступна в Европе, и наши методологии адаптированы под требования
+                                    ведущих IT-хабов Германии и других стран ЕС.</p>
+                            </div>
+                        </div>
+        
+                        <div class="faq__item">
+                            <div class="faq__question">
+                                <span>Есть ли поддержка после окончания?</span>
+                                <div class="faq__icon"><i class="fas fa-plus"></i></div>
+                            </div>
+                            <div class="faq__answer">
+                                <p>Да, вы получаете экспертную поддержку на всех этапах. Мы помогаем с подготовкой к интервью и
+                                    предоставляем рекомендации для наших партнеров.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="contact" id="contact">
+            <div class="container">
+                <div class="contact__grid">
+                    <div class="contact__info">
+                        <span class="section-tag">Свяжитесь с нами</span>
+                        <h2 class="section-title">Готовы к <br><span class="text-gradient">быстрому старту?</span></h2>
+                        <p class="contact__text">Запросите бесплатную консультацию по всем вопросам. Наши эксперты свяжутся с
+                            вами в течение 15 минут.</p>
+        
+                        <div class="contact__methods">
+                            <div class="method-card">
+                                <i class="fas fa-headset"></i>
+                                <span>Экспертная поддержка на всех этапах</span>
+                            </div>
+                        </div>
+                    </div>
+        
+                    <div class="contact__form-wrapper">
+                        <form id="mainForm" class="form">
+                            <div class="form__group">
+                                <input type="text" name="name" class="form__input" placeholder="Ваше имя" required>
+                            </div>
+                            <div class="form__group">
+                                <input type="email" name="email" class="form__input" placeholder="Email" required>
+                            </div>
+                            <div class="form__group">
+                                <input type="tel" name="phone" id="phoneInput" class="form__input"
+                                    placeholder="Телефон (+390...)" required>
+                            </div>
+        
+                            <div class="form__captcha">
+                                <span id="captchaQuestion" class="captcha-text"></span>
+                                <input type="number" id="captchaInput" class="form__input form__input--captcha" placeholder="?"
+                                    required>
+                            </div>
+        
+                            <div class="form__agree">
+                                <label class="checkbox">
+                                    <input type="checkbox" required checked>
+                                    <span class="checkbox__text">Согласен с политикой конфиденциальности</span>
+                                </label>
+                            </div>
+        
+                            <button type="submit" class="btn btn--primary btn--block">Узнать детали</button>
+        
+                            <div id="formMessage" class="form__message"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__col">
+                    <a href="./#hero" class="logo logo--footer">
+                        <?= $domainTitle ?>
+                    </a>
+                    <p class="footer__text">Инновационная технология обучения для быстрого старта в IT. Решения, которые
+                        меняют правила игры.</p>
+                </div>
+
+                <div class="footer__col">
+                    <h4 class="footer__title">Навигация</h4>
+                    <ul class="footer__links">
+                        <li><a href="./#hero">Главная</a></li>
+                        <li><a href="./#courses">Курсы</a></li>
+                        <li><a href="./#method">Обучение</a></li>
+                        <li><a href="./#contact">Контакты</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__col">
+                    <h4 class="footer__title">Документы</h4>
+                    <ul class="footer__links">
+                    <li><a href="./privacy.php">Privacy Policy</a></li>
+                    <li><a href="./cookies.php">Cookie Policy</a></li>
+                    <li><a href="./terms.php">Terms of Service</a></li>
+                    <li><a href="./return.php">Return Policy</a></li>
+                    <li><a href="./disclaimer.php">Disclaimer</a></li>
+                    <li><a href="./contact.php">Contact Us</a></li>
+                    <li><a href="./personal-data-policy.php">Data Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__col">
+                    <h4 class="footer__title">Контакты</h4>
+                    <ul class="footer__info">
+                        <li><i class="fas fa-phone"></i> +390697889457</li>
+                        <li><i class="fas fa-envelope"></i> hello@
+                            <?= $fullDomain ?>
+                        </li>
+                        <li><i class="fas fa-map-marker-alt"></i> Friedrichstraße 176, 10117 Berlin, Germany</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2026
+                    <?= $domainTitle ?>. Все права защищены. Предложение активно только в странах ЕС.
+                </p>
+            </div>
+        </div>
+    </footer>
+<div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu__content">
+        <ul class="mobile-menu__list">
+            <li><a href="./#hero" class="mobile-menu__link">Главная</a></li>
+            <li><a href="./#courses" class="mobile-menu__link">Направления</a></li>
+            <li><a href="./#method" class="mobile-menu__link">Методология</a></li>
+            <li><a href="./#career" class="mobile-menu__link">Карьера</a></li>
+            <li><a href="./#faq" class="mobile-menu__link">FAQ</a></li>
+            <li><a href="./#contact" class="mobile-menu__link btn btn--primary">Начать сейчас</a></li>
+        </ul>
+    </div>
+</div>
+
+<div id="cookiePopup" class="cookie-popup">
+    <div class="cookie-popup__inner">
+        <p>Этот сайт использует cookies для улучшения работы. Подробнее — в нашей <a href="./cookies.php">Cookie
+                политике</a>.</p>
+        <button id="acceptCookies" class="btn btn--secondary btn--sm">Принять</button>
+    </div>
+</div>
+    <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

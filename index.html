@@ -48,104 +48,114 @@
     </header>
 
     <main data-scroll-container>
-        <section class="hero" id="hero">
-            <div class="hero__bg">
-                <div class="hero__circle hero__circle--1"></div>
-                <div class="hero__circle hero__circle--2"></div>
+<section class="hero" id="hero">
+    <div class="hero__bg">
+        <div class="hero__circle hero__circle--1"></div>
+        <div class="hero__circle hero__circle--2"></div>
+    </div>
+
+    <div class="container hero__container">
+        <div class="hero__content">
+            <div class="hero__badge" data-aos="fade-down">
+                <i class="fas fa-certificate"></i> Золотой стандарт IT-образования в Германии
             </div>
-        
-            <div class="container hero__container">
-                <div class="hero__content">
-                    <div class="hero__badge" data-aos="fade-down">
-                        <i class="fas fa-rocket"></i> Платформа года в Германии
-                    </div>
-                    <h1 class="hero__title">
-                        Постройте карьеру, которая <span class="text-gradient">работает на вас</span>
-                    </h1>
-                    <p class="hero__subtitle">
-                        Инновационная технология обучения IT-специалистов. Переосмыслите подход к развитию и откройте новые
-                        горизонты проекта с AI-инструментами.
+            <h1 class="hero__title">
+                Спроектируйте интеллект, который <span class="text-gradient">масштабирует успех</span>
+            </h1>
+            <p class="hero__subtitle">
+                Прогрессивный стек обучения для инженеров нового поколения.
+                Освойте архитектуру будущего и автоматизируйте сложные циклы разработки с помощью прикладного AI.
+            </p>
+            <div class="hero__actions">
+                <a href="#contact" class="btn btn--primary">Активировать доступ</a>
+                <a href="#courses" class="btn btn--link">Программа стека <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+
+        <div class="hero__viz">
+            <div class="hero__card">
+                <div class="hero__card-icon"><i class="fas fa-terminal"></i></div>
+                <div class="hero__card-info">
+                    <span class="hero__card-label">Статус среды</span>
+                    <span class="hero__card-value" style="color: #00ff88;">Ready to Deploy</span>
+                </div>
+            </div>
+            <div class="hero__code-window">
+                <div class="code-header">
+                    <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                    <span style="font-size: 10px; opacity: 0.5; margin-left: 10px;">main.ts</span>
+                </div>
+                <code>
+                    <span class="token-1">const</span> ecosystem = <span class="token-2">"<?= $domainTitle ?>"</span>;<br>
+                    <span class="token-1">async function</span> <span class="token-3">init</span>() { <br>
+                    &nbsp;&nbsp;<span class="token-1">await</span> ecosystem.<span class="token-3">upgrade</span>(user.skills); <br>
+                    }
+                </code>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="courses" id="courses">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag" data-aos="fade-right">Направления подготовки 2026</span>
+            <h2 class="section-title">Инженерный стек <br><span class="text-gradient">нового поколения</span></h2>
+        </div>
+
+        <div class="courses__grid">
+            <div class="course-card" data-aos="fade-up">
+                <div class="course-card__inner">
+                    <div class="course-card__icon"><i class="fas fa-brain"></i></div>
+                    <div class="course-card__badge">Advanced</div>
+                    <h3 class="course-card__title">AI & Agentic Systems</h3>
+                    <p class="course-card__text">
+                        Проектирование автономных агентов и LLM-инфраструктуры. Переход от простых промптов к
+                        архитектуре самообучающихся систем.
                     </p>
-                    <div class="hero__actions">
-                        <a href="#contact" class="btn btn--primary">Начать сейчас</a>
-                        <a href="#courses" class="btn btn--link">Узнать детали <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-        
-                <div class="hero__viz">
-                    <div class="hero__card">
-                        <div class="hero__card-icon"><i class="fas fa-code"></i></div>
-                        <div class="hero__card-info">
-                            <span class="hero__card-label">Доступ к платформе</span>
-                            <span class="hero__card-value">Открыт</span>
-                        </div>
-                    </div>
-                    <div class="hero__code-window">
-                        <div class="code-header">
-                            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-                        </div>
-                        <code>
-                            <span class="token-1">const</span> school = <span class="token-2">"<?= $domainTitle ?>"</span>;<br>
-                            <span class="token-1">if</span> (user.ready) { <br>
-                            &nbsp;&nbsp;school.<span class="token-3">startEvolution</span>(); <br>
-                            }
-                        </code>
-                    </div>
+                    <ul class="course-card__list">
+                        <li><i class="fas fa-terminal"></i> PyTorch & LangChain</li>
+                        <li><i class="fas fa-microchip"></i> Архитектура нейросетей</li>
+                    </ul>
+                    <a href="#contact" class="course-card__link">Технический план</a>
                 </div>
             </div>
-        </section>
-        <section class="courses" id="courses">
-            <div class="container">
-                <div class="section-header">
-                    <span class="section-tag" data-aos="fade-right">Программы обучения</span>
-                    <h2 class="section-title">Технологии будущего, <br><span class="text-gradient">доступные сегодня</span></h2>
-                </div>
-        
-                <div class="courses__grid">
-                    <div class="course-card" data-aos="fade-up">
-                        <div class="course-card__inner">
-                            <div class="course-card__icon"><i class="fas fa-brain"></i></div>
-                            <h3 class="course-card__title">AI & Machine Learning</h3>
-                            <p class="course-card__text">AI-инструменты для реальных задач. Пошаговый путь, понятный каждому, от
-                                основ до нейросетей.</p>
-                            <ul class="course-card__list">
-                                <li><i class="fas fa-check"></i> Python & PyTorch</li>
-                                <li><i class="fas fa-check"></i> Промпт-инжиниринг</li>
-                            </ul>
-                            <a href="#contact" class="course-card__link">Узнать детали</a>
-                        </div>
-                    </div>
-        
-                    <div class="course-card" data-aos="fade-up" data-aos-delay="100">
-                        <div class="course-card__inner">
-                            <div class="course-card__icon"><i class="fas fa-layer-group"></i></div>
-                            <h3 class="course-card__title">Fullstack Developer</h3>
-                            <p class="course-card__text">Передовая цифровая инфраструктура. Постройте карьеру, создавая
-                                масштабируемые Web-приложения.</p>
-                            <ul class="course-card__list">
-                                <li><i class="fas fa-check"></i> React & Node.js</li>
-                                <li><i class="fas fa-check"></i> Cloud Architecture</li>
-                            </ul>
-                            <a href="#contact" class="course-card__link">Узнать детали</a>
-                        </div>
-                    </div>
-        
-                    <div class="course-card" data-aos="fade-up" data-aos-delay="200">
-                        <div class="course-card__inner">
-                            <div class="course-card__icon"><i class="fas fa-shield-halved"></i></div>
-                            <h3 class="course-card__title">Cybersecurity</h3>
-                            <p class="course-card__text">Методологии, доказавшие эффективность. Защита данных в эпоху глобальной
-                                цифровизации.</p>
-                            <ul class="course-card__list">
-                                <li><i class="fas fa-check"></i> Network Security</li>
-                                <li><i class="fas fa-check"></i> Ethical Hacking</li>
-                            </ul>
-                            <a href="#contact" class="course-card__link">Узнать детали</a>
-                        </div>
-                    </div>
+
+            <div class="course-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="course-card__inner">
+                    <div class="course-card__icon"><i class="fas fa-code-branch"></i></div>
+                    <div class="course-card__badge">Fullstack</div>
+                    <h3 class="course-card__title">Enterprise Development</h3>
+                    <p class="course-card__text">
+                        Создание высоконагруженных Web-экосистем. Методологии деплоя и масштабирования цифровых
+                        продуктов мирового уровня.
+                    </p>
+                    <ul class="course-card__list">
+                        <li><i class="fas fa-layer-group"></i> Next.js & Go</li>
+                        <li><i class="fas fa-cloud"></i> DevOps & Kubernetes</li>
+                    </ul>
+                    <a href="#contact" class="course-card__link">Программа стека</a>
                 </div>
             </div>
-        </section>
+
+            <div class="course-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="course-card__inner">
+                    <div class="course-card__icon"><i class="fas fa-user-shield"></i></div>
+                    <div class="course-card__badge">Security</div>
+                    <h3 class="course-card__title">Cyber Resilience</h3>
+                    <p class="course-card__text">
+                        Стратегии защиты критической инфраструктуры. Противодействие сложным угрозам и обеспечение
+                        суверенитета данных.
+                    </p>
+                    <ul class="course-card__list">
+                        <li><i class="fas fa-fingerprint"></i> Zero Trust Security</li>
+                        <li><i class="fas fa-bug"></i> Анализ уязвимостей</li>
+                    </ul>
+                    <a href="#contact" class="course-card__link">Спецификация</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
         <section class="method" id="method">
             <div class="container">
                 <div class="method__grid">
@@ -273,63 +283,67 @@
                 </div>
             </div>
         </section>
-        <section class="faq" id="faq">
-            <div class="container">
-                <div class="faq__wrapper">
-                    <div class="section-header text-center">
-                        <span class="section-tag">F.A.Q</span>
-                        <h2 class="section-title">Остались вопросы? <br><span class="text-gradient">У нас есть ответы</span>
-                        </h2>
+<section class="faq" id="faq">
+    <div class="container">
+        <div class="faq__wrapper">
+            <div class="section-header text-center">
+                <span class="section-tag">F.A.Q</span>
+                <h2 class="section-title">Часто задаваемые <br><span class="text-gradient">вопросы</span>
+                </h2>
+            </div>
+
+            <div class="faq__list">
+                <div class="faq__item">
+                    <div class="faq__question">
+                        <span>Насколько высокий порог входа в обучение?</span>
+                        <div class="faq__icon"><i class="fas fa-plus"></i></div>
                     </div>
-        
-                    <div class="faq__list">
-                        <div class="faq__item">
-                            <div class="faq__question">
-                                <span>Нужен ли опыт в программировании для старта?</span>
-                                <div class="faq__icon"><i class="fas fa-plus"></i></div>
-                            </div>
-                            <div class="faq__answer">
-                                <p>Нет, наша программа разработана так, что в ней легко разобраться без опыта. Мы предлагаем
-                                    пошаговый путь, понятный каждому, начиная с самых основ цифровой инфраструктуры.</p>
-                            </div>
-                        </div>
-        
-                        <div class="faq__item">
-                            <div class="faq__question">
-                                <span>Как долго длится обучение?</span>
-                                <div class="faq__icon"><i class="fas fa-plus"></i></div>
-                            </div>
-                            <div class="faq__answer">
-                                <p>Интенсивный курс рассчитан на 6 месяцев. Однако доступ к платформе открыт навсегда, так что
-                                    вы можете переосмыслить подход к развитию и обучаться в своем темпе.</p>
-                            </div>
-                        </div>
-        
-                        <div class="faq__item">
-                            <div class="faq__question">
-                                <span>Актуальны ли знания для рынка Европы?</span>
-                                <div class="faq__icon"><i class="fas fa-plus"></i></div>
-                            </div>
-                            <div class="faq__answer">
-                                <p>Абсолютно. Платформа уже доступна в Европе, и наши методологии адаптированы под требования
-                                    ведущих IT-хабов Германии и других стран ЕС.</p>
-                            </div>
-                        </div>
-        
-                        <div class="faq__item">
-                            <div class="faq__question">
-                                <span>Есть ли поддержка после окончания?</span>
-                                <div class="faq__icon"><i class="fas fa-plus"></i></div>
-                            </div>
-                            <div class="faq__answer">
-                                <p>Да, вы получаете экспертную поддержку на всех этапах. Мы помогаем с подготовкой к интервью и
-                                    предоставляем рекомендации для наших партнеров.</p>
-                            </div>
-                        </div>
+                    <div class="faq__answer">
+                        <p>Программа спроектирована по принципу «от фундамента к специализации». Даже при отсутствии
+                            глубокого технического бэкграунда, наш Low-code инструментарий позволит вам быстро освоить
+                            архитектуру систем и перейти к практике.</p>
+                    </div>
+                </div>
+
+                <div class="faq__item">
+                    <div class="faq__question">
+                        <span>Каков формат и длительность программы?</span>
+                        <div class="faq__icon"><i class="fas fa-plus"></i></div>
+                    </div>
+                    <div class="faq__answer">
+                        <p>Интенсивный трек занимает 6 месяцев. При этом вы получаете пожизненный доступ к обновлениям
+                            платформы и базе знаний 2026 года, что позволяет актуализировать навыки в соответствии с
+                            динамикой рынка.</p>
+                    </div>
+                </div>
+
+                <div class="faq__item">
+                    <div class="faq__question">
+                        <span>Соответствует ли диплом стандартам Евросоюза?</span>
+                        <div class="faq__icon"><i class="fas fa-plus"></i></div>
+                    </div>
+                    <div class="faq__answer">
+                        <p>Да, наши методологии полностью валидированы для европейских технологических хабов. Программа
+                            учитывает требования GDPR и локальные стандарты Германии, обеспечивая вам легитимное
+                            преимущество при найме в ЕС.</p>
+                    </div>
+                </div>
+
+                <div class="faq__item">
+                    <div class="faq__question">
+                        <span>Как работает система карьерного сопровождения?</span>
+                        <div class="faq__icon"><i class="fas fa-plus"></i></div>
+                    </div>
+                    <div class="faq__answer">
+                        <p>Мы не просто даем знания, а ведем вас до оффера. Это включает технический консалтинг, аудит
+                            вашего портфолио нашими экспертами и прямой доступ к вакансиям в компаниях-партнерах по всей
+                            Европе.</p>
                     </div>
                 </div>
             </div>
-        </section>
+        </div>
+    </div>
+</section>
         <section class="contact" id="contact">
             <div class="container">
                 <div class="contact__grid">
